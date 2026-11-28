@@ -6,51 +6,198 @@
     <title>Document</title>
     <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="app.css">
 </head>
 <body>
     <header class="container mt-3">
         <h1 class="text-center">Furniture <span class="">Store</span></h1>
     </header>
     <nav class="container mt-3 navbar navbar-expand-lg">
-        <div class="row align-items-center bg-primary py-4">
-            <div class="col-6 col-lg-2">
+        <div class="row align-items-center bg-primary py-4 w-100">
+            <div class="col-2 col-lg-2">
                 <a href="">
                     <img src="img/logo.svg" alt="" width="60">
                 </a>
             </div>
-            <div class="col-6 ">
+            <div class="col-10 col-lg-2 d-flex justify-content-end  ">
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
                 aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
                 </button>
             </div>
-            <div class="col-12 col-lg-10 collapse navbar-collapse" id="mainNavbar">
-                <div class="row align-items-center w-100">
-                    <div class="col-12 col-lg-7"   >
-                        <ul class="navbar-nav justify-content-center gap-3 ">
-                            <li class="nav-item"><a class="nav-link text-white" href="">Home</a></li>
-                            <li  class="nav-item"><a class="nav-link text-white" href="">About us</a></li>
-                            <li class="nav-item"><a class="nav-link text-white" href="">Shopping</a></li>
-                            <li class="nav-item"><a class="nav-link text-white" href="">Gallery</a></li>
-                            <li class="nav-item"><a class="nav-link text-white" href="">Contact us</a></li>
+            <div class="col-12 col-lg-8 collapse navbar-collapse " id="mainNavbar">
+                <div class="row  w-100">
+                    <div class="col-12 col-lg-7 d-flex justify-content-center"   >
+                        <ul class="navbar-nav  gap-3 d-flex justify-content-center ">
+                            <li class="nav-item"><a class="nav-link text-white text-center" href="">Home</a></li>
+                            <li  class="nav-item"><a class="nav-link text-white text-center" href="">About us</a></li>
+                            <li class="nav-item"><a class="nav-link text-white text-center" href="">Shopping</a></li>
+                            <li class="nav-item"><a class="nav-link text-white text-center" href="">Gallery</a></li>
+                            <li class="nav-item"><a class="nav-link text-white text-center" href="">Contact us</a></li>
                         </ul>
                     </div>
-                </div>
-            </div>
 
-            <div class="col-12 col-lg-3">
-                <div class="input-group">
-                <input class="form-control searching" type="search" placeholder="Enter something...">
-                <button class="btn btn-light" type="button">
-                    <i class="bi bi-search"></i>
-                </button>
+                    <div class="col-12 col-lg-5">
+                        <div class="input-group">
+                            <input class="form-control searching" type="search" placeholder="Enter something...">
+                            <button class="btn btn-light" type="button">
+                            <i class="bi bi-search"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div> 
             </div>
-            </div> 
 
 
         </div>
-
     </nav>
+    <main>
+        <section class="container ">
+            
+
+        </section>
+        <section class="container mt-3">
+            <h1 class="text-center">These are our products</h1>
+            <article class=" section row align-items-stretch m-0">
+                <div class="col-12 col-lg-6 p-0 m-0">
+                    <img class="w-100" src="img/producto1.jpg" alt="">
+                </div>
+                <div class=" col-12 col-lg-6 d-flex flex-column justify-content-center">
+                    <p class="text-center text-white">Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora tenetur sit dolorum ab, consequatur cum esse recusandae vel incidunt placeat ea eum voluptatem fugit neque itaque aut dolore explicabo nesciunt!</p>
+                    <p class="text-center text-white">$12,000</p>
+                    <button class="mb-3 w-25 align-self-center btn btn-primary" type="button">Add cart</button>
+                </div>
+            </article>
+        </section>
+        <section class="container mt-3">
+            <div class="row g-4">
+                <article class="col-12 col-lg-6 ">
+                    <div class="h-auto">
+                        <img class="w-100 h-100 object-fit-cover" src="img/producto2.jpg" alt="">
+                    </div>
+                    <div class="section content d-flex flex-column justify-content-center">
+                        <p class="text-white text-center">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aspernatur saepe reiciendis et at sint officia doloremque veniam consequuntur in similique? Enim harum laborum voluptatum cumque. Ut possimus eaque aspernatur hic!</p>
+                        <p class="text-center text-white">$12,000</p>
+                        <button class="mb-3 w-25 align-self-center btn btn-primary" type="button">Add cart</button>
+                    </div>
+                </article>
+                <article class=" col-12 col-lg-6 ">
+                    <div class="h-auto">
+                        <img class="w-100 object-fit-cover" src="img/producto3.jpg" alt="">
+                    </div>
+                    <div class="section content d-flex flex-column justify-content-center">
+                        <p class="text-white text-center">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aspernatur saepe reiciendis et at sint officia doloremque veniam consequuntur in similique? Enim harum laborum voluptatum cumque. Ut possimus eaque aspernatur hic!</p>
+                        <p class="text-center text-white">$12,000</p>
+                        <button class="mb-3 w-25 align-self-center btn btn-primary" type="button">Add cart</button>
+                    </div>
+                </article>   
+            </div>
+
+        </section>
+        <section class="container mt-3">
+            <div class="row g-4 d-flex justify-content-center">
+                <article class="col-lg-4 ">
+                    <div class="h-auto">
+                        <img class="w-100" src="img/producto4.jpg" alt="">
+                    </div>
+                    <div class="section content d-flex flex-column justify-content-center">
+                        <p class="text-white text-center">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aspernatur saepe reiciendis et at sint officia doloremque veniam consequuntur in similique? Enim harum laborum voluptatum cumque. Ut possimus eaque aspernatur hic!</p>
+                        <p class="text-center text-white">$12,000</p>
+                        <button class="mb-3 w-25 align-self-center btn btn-primary" type="button">Add cart</button>
+                    </div>                    
+
+                </article>
+                <article class="col-lg-4">
+                    <div class=" h-auto">
+                        <img class="w-100" src="img/producto5.jpg" alt="">
+                    </div>
+                    <div class=" section content d-flex flex-column justify-content-center">
+                        <p class="text-white text-center">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aspernatur saepe reiciendis et at sint officia doloremque veniam consequuntur in similique? Enim harum laborum voluptatum cumque. Ut possimus eaque aspernatur hic!</p>
+                        <p class="text-center text-white">$12,000</p>
+                        <button class="mb-3 w-25 align-self-center btn btn-primary" type="button">Add cart</button>
+                    </div>
+                </article>
+                <article class="col-lg-4">
+                    <div class="section h-100 content d-flex flex-column justify-content-center">
+                        <img class="w-100" src="img/producto6.jpg" alt="">
+                        <p class="text-white text-center">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aspernatur saepe reiciendis et at sint officia doloremque veniam consequuntur in similique? Enim harum laborum voluptatum cumque. Ut possimus eaque aspernatur hic!</p>
+                        <p class="text-center text-white">$12,000</p>
+                        <button class="mb-3 w-25 align-self-center btn btn-primary" type="button">Add cart</button>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+        <section class="container mt-3">
+            <div class="row g-4 justify-content-center">
+
+                <div class="col-lg-4">
+                    <article class="square">
+                        <img class="w-100" src="img/galeria_07.jpg" alt="">
+                        <div class="content">
+                            <p class="text-white text-center">Office</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-lg-4">
+                    <article class="square">
+                        <img class="w-100" src="img/galeria_08.jpg" alt="">
+                        <div class="content">
+                            <p class="text-white text-center">Home</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-lg-4">
+                    <article class="square">
+                        <img class="w-100" src="img/galeria_09.jpg" alt="">
+                        <div class="content">
+                            <p class="text-white text-center">Kitchen</p>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+
+        </section>
+        <footer class="container mt-5">
+            <div class="group row p-4">
+                <section class="col-lg-4 text-center">
+                <h3 class="text-white">Categories</h3>
+                <ul class="list1 list-unstyled">
+                    <li><a class="text-decoration-none text-white" href="#Kitchen">Kitchen</a></li>
+                    <li><a class="text-decoration-none text-white" href="#Office">Office</a></li>
+                    <li><a class="text-decoration-none text-white" href="#Garden">Garden</a></li>
+                    <li><a class="text-decoration-none text-white" href="#Garage">Garage</a></li>
+                    <li><a class="text-decoration-none text-white" href="#Rooms">Rooms</a></li>
+                </ul>
+                </section>
+                <section class="col-lg-4 text-center">
+                <h3 class="text-white">About us</h3>
+                <ul class="list1 list-unstyled">
+                    <li><a class="text-decoration-none text-white" href="">Our Story</a></li>
+                    <li><a class="text-decoration-none text-white" href="">Career</a></li>
+                    <li><a class="text-decoration-none text-white" href="">Privacy Policy</a></li>
+                </ul>
+                </section>
+                <section class="col-lg-4 text-center">
+                <h3 class="text-white">Support</h3>
+                <ul class="list1 list-unstyled">
+                    <li><a class="text-decoration-none text-white" href="#">Contact</a></li>
+                    <li><a class="text-decoration-none text-white" href="">Support</a></li>
+                    <li><a class="text-decoration-none text-white" href="#">FAQ</a></li>
+                </ul>
+                </section>
+            </div>
+            <div class="row ars p-4">
+                <p class="text-white text-center align-self-center">&copy;2026 Furniture Store . All right reserved</p>
+            </div>
+
+        </footer>
+
+    </main>
     
 
 

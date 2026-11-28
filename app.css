@@ -1,0 +1,21 @@
+
+.section{
+    background-color: #037bc0;
+}
+
+
+.square{
+    border-radius: 10px 10px 2px 2px;
+    overflow:hidden;
+    background-color: #037bc0;
+    border: 1px solid rgba(101, 168, 255, 0.548);
+    
+}
+
+.group{
+    background-color: rgb(66, 65, 65);
+}
+
+.ars{
+    background-color: rgb(43, 42, 42);
+}
