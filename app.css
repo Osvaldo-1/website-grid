@@ -19,3 +19,36 @@
 .ars{
     background-color: rgb(43, 42, 42);
 }
+
+
+.section1 .article{
+    background-size:cover;
+    background-position: center;
+    min-height: 500px;
+
+}
+
+.section1 .article{
+    background-image: url(img/principal.jpg);
+}
+
+.section1 .slide2{
+    background-image: url(img/img2.jpg);
+}
+.section1 .slide3{
+    background-image: url(img/img3.jpe);
+}
+
+.carousel-item{
+    transition: opacity 2.5s ease-out;
+}
+
+
+.section1 .sale{
+    height: 70px;
+    width: 170px;
+    background-color: white;
+    border-radius: 0.3rem;
+    border: none; 
+}
+
