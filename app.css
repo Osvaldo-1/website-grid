@@ -3,12 +3,22 @@
     background-color: #037bc0;
 }
 
+.cardt{
+    transition: transform 0.3s ease , box-shadow 0.3s ease;
+}
+
+.cardt:hover{
+    transform: translateY(-8px);
+    box-shadow: 0px 8px 18px rgba(0,0,0,0.2);
+}
+
 
 .square{
     border-radius: 10px 10px 2px 2px;
     overflow:hidden;
     background-color: #037bc0;
     border: 1px solid rgba(101, 168, 255, 0.548);
+    background-color:rgba(101, 168, 255, 0.548) ;
     
 }
 
